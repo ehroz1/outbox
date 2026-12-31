@@ -1,0 +1,4 @@
+HSPLcom/ehroz/keyboard/ime/**->**(**)**
+HSPLcom/ehroz/keyboard/core/**->**(**)**
+Lcom/ehroz/keyboard/ime/**;
+Lcom/ehroz/keyboard/core/**;
